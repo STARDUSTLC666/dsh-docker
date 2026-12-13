@@ -2,9 +2,9 @@
 
 # Docker
 
-> **Inspect containers and logs read-only from DeepSeek Harness, then approve state changes explicitly.**
+> **Check container health and logs before deciding whether a restart will help.**
 
-Docker management plugin for DeepSeek Harness (`>=0.2.2-rc.3`) with container/image health checks, log diagnosis, approval-gated `exec` & lifecycle actions, and clean Cordis hot-reload teardown.
+Inspect Docker containers and images in DeepSeek Harness and read logs to trace a failure. Commands inside a container and changes to its lifecycle follow the host approval process. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/@stardustlc/dsh-docker)](https://www.npmjs.com/package/@stardustlc/dsh-docker) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-docker-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-docker) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-docker-total-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-docker)
 

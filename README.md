@@ -2,9 +2,9 @@
 
 # Docker
 
-> **在 DeepSeek Harness 里只读巡检容器与日志，审批确认后再执行变更。**
+> **容器启动失败时，先看状态和日志，再决定是否需要重启。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）Docker 管理插件：提供容器/镜像状态巡检、日志排障与受宿主审批保护的 `exec` 及生命周期操作，支持 Cordis 热重载清理。
+在 DeepSeek Harness 中查看容器、镜像和健康状态，调取日志查找出错原因。需要在容器内执行命令或更改运行状态时，插件沿用宿主的审批流程。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/@stardustlc/dsh-docker)](https://www.npmjs.com/package/@stardustlc/dsh-docker) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-docker-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-docker) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-docker-total-downloads.svg)](https://www.npmjs.com/package/@stardustlc/dsh-docker)
 
